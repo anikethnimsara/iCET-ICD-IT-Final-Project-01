@@ -1,10 +1,53 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    margin: 0;
-    padding: 20px;
+* {
+    box-sizing: border-box;
 }
 
-h1 {
-    color: #d62828;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #252525;
+}
+
+.topbar {
+    min-height: 76px;
+    background: #211d1d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 28px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: #e53935;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.brand p {
+    margin: 4px 0 0;
+    color: #c8c3c3;
+    font-size: 12px;
+}
+
+.owner-labele {
+    color: #9be2ae;
+    font-size: 13px;
 }
