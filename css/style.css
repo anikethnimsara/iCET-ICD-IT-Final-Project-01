@@ -156,3 +156,126 @@ body {
     color: #858585;
     font-size: 13px;
 }
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.stats-card {
+    background: white;
+    border: 1px solid #ededed;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.stats-card span {
+    color: #777;
+    font-size: 13px;
+}
+
+.stats-card strong {
+    display: block;
+    margin-top: 12px;
+    font-size: 27px;
+}
+
+.panel {
+    background: white;
+    border: 1px solid #ededed;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.welcome-panel {
+    min-height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(110deg, #fff 55%, #fff0ed);
+}
+
+.panel h3 {
+    margin: 0 0 16px;
+    font-size: 17px;
+}
+
+.primary-button {
+    border: 0;
+    border-radius: 7px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    background: #df3934;
+    color: white;
+
+}
+
+.primary-button:hover {
+    background: #bd2d29;
+}
+
+.welcom-panel-icon {
+    font-size: 85px;
+    padding: 10px 30px;
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.panel-heading h3 {
+    margin: 0;
+}
+
+.text-button {
+    border: 0;
+    border-radius: 7px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    background: transparent;
+    color: #d8322d;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    padding: 13px 10px;
+    border-bottom: 1px solid #eeeeee;
+    white-space: nowrap;
+    color: #777;
+    background: #fafafa;
+    font-weight: bold;
+}
+
+td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #eeeeee;
+    white-space: nowrap;
+    color: #444;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #888;
+    font-size: 12px;
+}
