@@ -279,3 +279,166 @@ footer {
     color: #888;
     font-size: 12px;
 }
+
+.order-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(280px, 0.9fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.category-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 17px;
+    flex-wrap: wrap;
+}
+
+.category-button {
+    border: 0;
+    border-radius: 7px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    background: #f1f1f1;
+    color: #555;
+}
+
+.category-button.active {
+    background: #df3934;
+    color: white;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.menu-item {
+    border: 1px solid #ededed;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.food-icon {
+    font-size: 32px;
+}
+
+.menu-item h4 {
+    margin: 8px 0 5px;
+}
+
+.menu-item p {
+    color: #d8322d;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.menu-item button {
+    width: 100%;
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.panel-heading h3 {
+    margin: 0;
+}
+
+.cart-count {
+    color: #d8322d;
+    font-size: 12px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+    font: inherit;
+    font-size: 13px;
+}
+
+.cart-items {
+    min-height: 120px;
+    margin: 15px 0;
+}
+
+.empty-message {
+    text-align: center;
+    color: #999;
+    padding: 25px 0;
+    font-size: 13px;
+}
+
+.bill-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+.total-row {
+    border-top: 1px solid #ddd;
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+.secondary-button {
+    border: 0;
+    border-radius: 7px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    background: #eeeeee;
+    color: #444;
+}
+
+.full-button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.cart-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+.cart-line small {
+    display: block;
+    color: #888;
+    margin-top: 4px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.quantity-controls button {
+    border: 0;
+    background: #eee;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 4px 8px;
+}

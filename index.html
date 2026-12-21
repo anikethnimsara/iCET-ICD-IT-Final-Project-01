@@ -36,7 +36,7 @@
         </div>
 
         <div class="main-content">
-            <section id="dashboard" class="page-section active-section">
+            <section id="dashboard" class="page-section ">
                 <div class="page-heading">
                     <div>
                         <p class="about">OVERVIEW</p>
@@ -83,6 +83,98 @@
                     </div>
                 </div>
             </section>
+            <section id="order" class="page-section active-section">
+                <div class="page-heading">
+                    <div>
+                        <p class="about">SALES ITEMS</p>
+                        <h2>Place an Order</h2>
+                        <p class="muted">Choose menu items and add them.</p>
+                    </div>
+                </div>
+                <div class="order-layout">
+                    <div class="panel menu-panel">
+                        <div class="panel-heading">
+                            <h3>Our Menu</h3><span class="muted small-text">Burgers, fries & drinks</span>
+                        </div>
+                        <div class="category-tabs">
+                            <button class="category-button active" data-category="All">All</button>
+                            <button class="category-button" data-category="Burger">Burgers</button>
+                            <button class="category-button" data-category="Fries">Fries</button>
+                            <button class="category-button" data-category="Drink">Drinks</button>
+                        </div>
+                        <div id="menuProducts" class="menu-grid">
+                            <div class="menu-item">
+                                <div class="food-icon">🍔</div>
+                                <h4>Cheese Burger</h4>
+                                <p>Rs. 1050.00</p>
+                                <button class="primary-button" onclick="">Add to Cart</button>
+                            </div>
+                            <div class="menu-item">
+                                <div class="food-icon">🍔</div>
+                                <h4>Cheese Burger</h4>
+                                <p>Rs. 1050.00</p>
+                                <button class="primary-button" onclick="">Add to Cart</button>
+                            </div>
+                            <div class="menu-item">
+                                <div class="food-icon">🍟</div>
+                                <h4>Cheese Burger</h4>
+                                <p>Rs. 1050.00</p>
+                                <button class="primary-button" onclick="">Add to Cart</button>
+                            </div>
+                            <div class="menu-item">
+                                <div class="food-icon">🍟</div>
+                                <h4>Cheese Burger</h4>
+                                <p>Rs. 1050.00</p>
+                                <button class="primary-button" onclick="">Add to Cart</button>
+                            </div>
+                            <div class="menu-item">
+                                <div class="food-icon">🥤</div>
+                                <h4>Cheese Burger</h4>
+                                <p>Rs. 1050.00</p>
+                                <button class="primary-button" onclick="">Add to Cart</button>
+                            </div>
+                            <div class="menu-item">
+                                <div class="food-icon">🥤</div>
+                                <h4>Cheese Burger</h4>
+                                <p>Rs. 1050.00</p>
+                                <button class="primary-button" onclick="">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel cart-panel">
+                        <div class="panel-heading">
+                            <h3>Current Order</h3><span class="cart-count" id="cartCount">0 items</span>
+                        </div>
+                        <label for="orderCustomer">Customer</label>
+                        <select id="orderCustomer">
+                            <option value="">Customer 01</option>
+                            <option value="">Customer 02</option>
+                            <option value="">Customer 03</option>
+                        </select>
+                        <div id="cartItems" class="cart-items">
+                            <p class="empty-message">Your cart is empty.</p>
+
+                            <div class="cart-line">
+                                <!-- <div>
+                                    <strong>Item Name</strong>
+                                    <small>Rs.00.00</small>
+                                </div>
+                                <div class="quantity-controls">
+                                    <button onclick="">−</button>
+                                    <strong>000</strong>
+                                    <button onclick="">+</button>
+                                </div> -->
+                            </div>
+                        </div>
+                        <div class="bill-row"><span>Subtotal</span><strong id="cartSubtotal">Rs. 0.00</strong></div>
+                        <div class="bill-row total-row"><span>Total</span><strong id="cartTotal">Rs. 0.00</strong></div>
+                        <button id="placeOrderButton" class="primary-button full-button">Place Order</button>
+                        <button id="clearCartButton" class="secondary-button full-button">Clear Cart</button>
+                        <div id="orderMessage" class="message"></div>
+                    </div>
+                </div>
+            </section>
+
         </div>
     </div>
 
