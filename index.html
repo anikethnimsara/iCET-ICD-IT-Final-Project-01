@@ -17,68 +17,71 @@
                 <p>Burger Shop Management System</p>
             </div>
         </div>
-        <span class="owner-labele">Aniketh Nimsara</span>
+        <span class="owner-label">Aniketh Nimsara</span>
     </header>
 
     <div class="page-layout">
-        <div class="sidebar">
+        <aside class="sidebar">
             <p class="menu-title">MAIN MENU</p>
-            <button class="nav-button active" data-section="dashboard">▦ Dashboard</button>
-            <button class="nav-button" data-section="pos">▣ Place Order</button>
-            <button class="nav-button" data-section="customers">♙ Customers</button>
-            <button class="nav-button" data-section="products">☰ Products</button>
-            <button class="nav-button" data-section="orders">▤ Orders</button>
+            <button type="button" class="nav-button active" data-section="dashboard">▦ Dashboard</button>
+            <button type="button" class="nav-button" data-section="order">▣ Place Order</button>
+            <button type="button" class="nav-button" data-section="customers">♙ Customers</button>
+            <button type="button" class="nav-button" data-section="products">☰ Products</button>
+            <button type="button" class="nav-button" data-section="orders">▤ Orders</button>
             <div class="sidebar-note">
                 <strong>GrillMaster</strong>
                 <small>Fresh burgers. Happy customers.</small>
             </div>
-            </p>
-        </div>
+        </aside>
 
-        <div class="main-content">
-            <section id="dashboard" class="page-section ">
+        <main class="main-content">
+            <section id="dashboard" class="page-section active-section">
                 <div class="page-heading">
                     <div>
                         <p class="about">OVERVIEW</p>
                         <h2>Dashboard</h2>
-                        <P class="muted">Welcome to GrillMaster Burger Shop.</P>
+                        <p class="muted">Welcome to GrillMaster Burger Shop.</p>
                     </div>
                 </div>
+
                 <div class="stats-grid">
                     <div class="stats-card"><span>Total Customers</span><strong id="totalCustomers">0</strong></div>
                     <div class="stats-card"><span>Total Products</span><strong id="totalProducts">0</strong></div>
                     <div class="stats-card"><span>Total Orders</span><strong id="totalOrders">0</strong></div>
                     <div class="stats-card"><span>Total Sales</span><strong id="totalSales">Rs. 0.00</strong></div>
                 </div>
+
                 <div class="panel welcome-panel">
                     <div>
                         <p class="about">GRILLMASTER</p>
                         <h3>Create an order</h3>
-                        <P class="muted">Welcome to GrillMaster Order Panel.</P>
-                        <button class="primary-button">Create New Order</button>
+                        <p class="muted">Welcome to GrillMaster Order Panel.</p>
+                        <button type="button" class="primary-button" data-go="order">Create New Order</button>
                     </div>
-                    <div class="welcom-panel-icon">🍔</div>
+                    <div class="welcome-panel-icon">🍔</div>
                 </div>
+
                 <div class="panel">
                     <div class="panel-heading">
-                        <h3>Recent Orders</h3><button class="text-button" data-go="orders">View all</button>
+                        <h3>Recent Orders</h3>
+                        <button type="button" class="text-button" data-go="orders">View all</button>
                     </div>
                     <div class="table-wrap">
                         <table>
-                            <tr>
-                                <th>Order ID</th>
-                                <th>Customer</th>
-                                <th>Date</th>
-                                <th>Total</th>
-                                <th>Status</th>
-                            </tr>
-                            <tr id="recentOrdersTable">
-                                <td>order </td>
-                                <td>cus name</td>
-                                <td>YYYY:MM:DD</td>
-                                <td>RS.0</td>
-                                <td>yoo</td>
-                            </tr>
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Total</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="recentOrdersTable">
+                                <tr>
+                                    <td colspan="5" class="empty-cell">No recent orders.</td>
+                                </tr>
+                            </tbody>
                         </table>
                     </div>
                 </div>
@@ -88,98 +91,218 @@
                     <div>
                         <p class="about">SALES ITEMS</p>
                         <h2>Place an Order</h2>
-                        <p class="muted">Choose menu items and add them.</p>
+                        <p class="muted">Choose menu items and add them to the current order.</p>
                     </div>
                 </div>
+
                 <div class="order-layout">
                     <div class="panel menu-panel">
                         <div class="panel-heading">
-                            <h3>Our Menu</h3><span class="muted small-text">Burgers, fries & drinks</span>
+                            <h3>Our Menu</h3>
+                            <span class="muted small-text">Burgers, fries &amp; drinks</span>
                         </div>
                         <div class="category-tabs">
-                            <button class="category-button active" data-category="All">All</button>
-                            <button class="category-button" data-category="Burger">Burgers</button>
-                            <button class="category-button" data-category="Fries">Fries</button>
-                            <button class="category-button" data-category="Drink">Drinks</button>
+                            <button type="button" class="category-button active" data-category="All">All</button>
+                            <button type="button" class="category-button" data-category="Burger">Burgers</button>
+                            <button type="button" class="category-button" data-category="Fries">Fries</button>
+                            <button type="button" class="category-button" data-category="Drink">Drinks</button>
                         </div>
                         <div id="menuProducts" class="menu-grid">
-                            <div class="menu-item">
-                                <div class="food-icon">🍔</div>
-                                <h4>Cheese Burger</h4>
-                                <p>Rs. 1050.00</p>
-                                <button class="primary-button" onclick="">Add to Cart</button>
-                            </div>
-                            <div class="menu-item">
-                                <div class="food-icon">🍔</div>
-                                <h4>Cheese Burger</h4>
-                                <p>Rs. 1050.00</p>
-                                <button class="primary-button" onclick="">Add to Cart</button>
-                            </div>
-                            <div class="menu-item">
-                                <div class="food-icon">🍟</div>
-                                <h4>Cheese Burger</h4>
-                                <p>Rs. 1050.00</p>
-                                <button class="primary-button" onclick="">Add to Cart</button>
-                            </div>
-                            <div class="menu-item">
-                                <div class="food-icon">🍟</div>
-                                <h4>Cheese Burger</h4>
-                                <p>Rs. 1050.00</p>
-                                <button class="primary-button" onclick="">Add to Cart</button>
-                            </div>
-                            <div class="menu-item">
-                                <div class="food-icon">🥤</div>
-                                <h4>Cheese Burger</h4>
-                                <p>Rs. 1050.00</p>
-                                <button class="primary-button" onclick="">Add to Cart</button>
-                            </div>
-                            <div class="menu-item">
-                                <div class="food-icon">🥤</div>
-                                <h4>Cheese Burger</h4>
-                                <p>Rs. 1050.00</p>
-                                <button class="primary-button" onclick="">Add to Cart</button>
-                            </div>
+                            <p class="empty-message">Products will appear here.</p>
                         </div>
                     </div>
+
                     <div class="panel cart-panel">
                         <div class="panel-heading">
-                            <h3>Current Order</h3><span class="cart-count" id="cartCount">0 items</span>
+                            <h3>Current Order</h3>
+                            <span class="cart-count" id="cartCount">0 items</span>
                         </div>
                         <label for="orderCustomer">Customer</label>
                         <select id="orderCustomer">
-                            <option value="">Customer 01</option>
-                            <option value="">Customer 02</option>
-                            <option value="">Customer 03</option>
+                            <option value="">Select Customer</option>
                         </select>
                         <div id="cartItems" class="cart-items">
                             <p class="empty-message">Your cart is empty.</p>
-
-                            <div class="cart-line">
-                                <!-- <div>
-                                    <strong>Item Name</strong>
-                                    <small>Rs.00.00</small>
-                                </div>
-                                <div class="quantity-controls">
-                                    <button onclick="">−</button>
-                                    <strong>000</strong>
-                                    <button onclick="">+</button>
-                                </div> -->
-                            </div>
                         </div>
                         <div class="bill-row"><span>Subtotal</span><strong id="cartSubtotal">Rs. 0.00</strong></div>
                         <div class="bill-row total-row"><span>Total</span><strong id="cartTotal">Rs. 0.00</strong></div>
-                        <button id="placeOrderButton" class="primary-button full-button">Place Order</button>
-                        <button id="clearCartButton" class="secondary-button full-button">Clear Cart</button>
-                        <div id="orderMessage" class="message"></div>
+                        <button type="button" id="placeOrderButton" class="primary-button full-button">Place
+                            Order</button>
+                        <button type="button" id="clearCartButton" class="secondary-button full-button">Clear
+                            Cart</button>
+                        <div id="orderMessage" class="message" aria-live="polite"></div>
                     </div>
                 </div>
             </section>
+            <section id="customers" class="page-section active-section">
+                <div class="page-heading">
+                    <div>
+                        <p class="about">CUSTOMER DETAILS</p>
+                        <h2>Customer Management</h2>
+                        <p class="muted">Add, view, update and delete customers.</p>
+                    </div>
+                </div>
 
-        </div>
+                <div class="panel">
+                    <h3 id="customerFormTitle">Add Customer</h3>
+                    <form id="customerForm" class="form-grid">
+                        <input type="hidden" id="customerEditId">
+                        <div>
+                            <label for="customerName">Customer Name</label>
+                            <input id="customerName" type="text" placeholder="Enter customer name" required>
+                        </div>
+                        <div>
+                            <label for="customerPhone">Phone Number</label>
+                            <input id="customerPhone" type="tel" placeholder="Enter phone number" required>
+                        </div>
+                        <div>
+                            <label for="customerAddress">Address</label>
+                            <input id="customerAddress" type="text" placeholder="Enter address">
+                        </div>
+                        <div class="form-actions">
+                            <button class="primary-button" type="submit" id="customerSaveButton">Add Customer</button>
+                            <button class="secondary-button" type="button" id="customerCancelButton">Clear</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <h3>Customer List</h3>
+                        <input class="search-input" id="customerSearch" type="search" placeholder="Search customers...">
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Phone</th>
+                                    <th>Address</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="customersTable">
+                                <tr>
+                                    <td colspan="5" class="empty-cell">No customers found.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            <section id="products" class="page-section active-section">
+                <div class="page-heading">
+                    <div>
+                        <p class="about">MENU DETAILS</p>
+                        <h2>Product Management</h2>
+                        <p class="muted">Manage burgers, fries and drinks.</p>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h3 id="productFormTitle">Add Product</h3>
+                    <form id="productForm" class="form-grid">
+                        <input type="hidden" id="productEditId">
+                        <div>
+                            <label for="productName">Product Name</label>
+                            <input id="productName" type="text" placeholder="Enter product name" required>
+                        </div>
+                        <div>
+                            <label for="productCategory">Category</label>
+                            <select id="productCategory" required>
+                                <option value="Burger">Burger</option>
+                                <option value="Fries">Fries</option>
+                                <option value="Drink">Drink</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="productPrice">Price (Rs.)</label>
+                            <input id="productPrice" type="number" min="1" step="0.01" placeholder="Enter price"
+                                required>
+                        </div>
+                        <div class="form-actions">
+                            <button class="primary-button" type="submit" id="productSaveButton">Add Product</button>
+                            <button class="secondary-button" type="button" id="productCancelButton">Clear</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <h3>Product List</h3>
+                        <input class="search-input" id="productSearch" type="search" placeholder="Search products...">
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Product</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="productsTable">
+                                <tr>
+                                    <td colspan="5" class="empty-cell">No products found.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            <section id="orders" class="page-section active-section">
+                <div class="page-heading">
+                    <div>
+                        <p class="about">SALES RECORDS</p>
+                        <h2>Order Management</h2>
+                        <p class="muted">View, update status and delete orders.</p>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <h3>Order List</h3>
+                        <input class="search-input" id="orderSearch" type="search"
+                            placeholder="Search order or customer...">
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Items</th>
+                                    <th>Total</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="ordersTable">
+                                <tr>
+                                    <td colspan="7" class="empty-cell">No orders found.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="receiptPanel" class="panel receipt-panel" hidden>
+                    <div class="panel-heading">
+                        <h3>Order Summary / Receipt</h3>
+                        <button type="button" class="text-button" id="closeReceiptButton">Close</button>
+                    </div>
+                    <div id="receiptContent"></div>
+                    <button type="button" class="secondary-button" onclick="window.print()">Print Receipt</button>
+                </div>
+            </section>
+        </main>
     </div>
 
     <footer>GrillMaster · Burger Shop · @ ICD124 · # Aniketh Nimsara</footer>
-
     <script src="js/app.js"></script>
 </body>
 
